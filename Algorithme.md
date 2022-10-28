@@ -82,7 +82,13 @@ T = \left[
 \right]
 $$
 
-La première ligne de la matrice est égale à : $$ \frac 1 {\sqrt{8}} $$ comme attendue avec l'équation précente  (pour *i* = 0)
+La première ligne de la matrice est égale à : 
+
+$$ 
+\frac 1 {\sqrt{8}} 
+$$ 
+
+comme attendue avec l'équation précédente (pour *i* = 0)
 
 Les colonnes de T forment un ensemble orthonormé, donc T est une matrice orthogonale. Lorsque l'on effectue
 la DCT inverse, l'orthogonalité de T est importante, car l'inverse de T est T', qui est facile à calculer.
