@@ -16,3 +16,5 @@
         |__________________________________ |/     /  /
                                                   ( )/
 
+
+Vincent Robin, ENSTA Bretagne, vincent.robin@ensta-bretagne.org
