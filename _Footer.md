@@ -1,1 +1,1 @@
-Vincent Robin, ENSTA Bretagne, vincent.robin@ensta-bretagne.org
+*Vincent Robin, ENSTA Bretagne, vincent.robin@ensta-bretagne.org*
