@@ -15,3 +15,6 @@
         |  o o o                 [-------]  |  /    _)_
         |__________________________________ |/     /  /
                                                   ( )/
+
+
+![image](https://digilent.com/reference/_media/reference/programmable-logic/nexys-a7/nexys-a7-obl-600.png)
