@@ -217,7 +217,6 @@ $$
 C_{i,j} = round \left( 
     \frac {D_{i,j}} {Q_{i,j}} 
 \right)
-
 $$
 
 $$
