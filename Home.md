@@ -15,6 +15,3 @@
         |  o o o                 [-------]  |  /    _)_
         |__________________________________ |/     /  /
                                                   ( )/
-
-
-Vincent Robin, ENSTA Bretagne, vincent.robin@ensta-bretagne.org
