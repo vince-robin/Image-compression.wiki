@@ -1,6 +1,6 @@
 1. Conversion RGB vers YCbCr 
 2. Chroma subsampling pour passer au format 4:2:0
-3. Découpage de l'image en bloc 8x8. 
+3. Découpage de l'image en bloc 8x8
 4. Application d'une DCT (Discrete Cosine Trasnform) sur chaque bloc
 5. Quantification
 6. Encodage zig-zag
