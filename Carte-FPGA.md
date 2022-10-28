@@ -1,0 +1,2 @@
+La carte utilisée pour ce projet est une NexysA7 équipée d'un FPGA de chez Xilinx et de fourniture Digilent.
+D'un point de vue logiciel, Vivado est l'outil de développement mis à disposition par Xilinx.
