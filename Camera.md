@@ -16,14 +16,25 @@ L'OV7670/OV7171 contient un circuit de matrice de couleur 3x3. Cette matrice de 
 Le circuit matriciel est actif en YUV/YCbCr et d'autres formats dérivés de YUV/YCrCb sont montrés ci-dessous :
 
 Le signal Y ne provient pas de la matrice de couleur. Le capteur génère directement le signal Y à partir du RGB original. La matrice de couleurs effectue la correction des couleurs, la conversion de RGB en YUV/YCbCr, le contrôle de la teinte et de la saturation des couleurs. Bien que le signal Y ne provienne pas de la matrice de couleur, le calcul doit être effectué par une matrice 3x3 pour obtenir la matrice combinée comme indiqué ci-dessous :
-
-CombinedMatrix = SaturationMatrix x HueMatrix x ConversionMatrix x CorrectionMatrix et ensuite prendre les deux lignes pour UV/CbCr comme matrice de couleur finale.
+$$
+CombinedMatrix = SaturationMatrix x HueMatrix x ConversionMatrix x CorrectionMatrix
+$$
+Et ensuite prendre les deux lignes pour UV/CbCr comme matrice de couleur finale.
 
 #### Matrice de correction des couleurs
 Vous trouverez ci-dessous la matrice de correction des couleurs recommandée pour le module OV7670:
 
 ####  Matrice de conversion RVB vers YUV
-La matrice de conversion des couleurs peut être dérivée des équations standard ci-dessous : Y = 0,59G + 0,31R + 0,11B
-U = B - Y V = R - Y
-Cr = 0,713 (R - Y)
-Cb = 0,563 (B - Y)
+La matrice de conversion des couleurs peut être dérivée des équations standard ci-dessous : 
+
+$$
+\left\{
+\begin{array}{ll}
+  Y = 0,59G + 0,31R + 0,11B \\
+  U = B - Y \\
+  V = R - Y \\
+  Cr = 0,713 (R - Y) \\
+  Cb = 0,563 (B - Y)
+\end{array}
+\right.
+$$
