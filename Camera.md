@@ -204,22 +204,16 @@ Value  | Register | Description
 0x87C4 | GAM13 | Gamma Curve 13th Segment Input End   Point
 0x88D7 | GAM14 | Gamma Curve 14th Segment Input End   Point
 0x89E8 | GAM15 | Gamma Curve 15th Segment Input End   Point
-0x9F78 | HRL | High reference level
+0x8C00 | RGB444 | RGB444 Set RGB format
 0x9F78 | HAECC1 | Histogram-based AEC/AGC Control 1
-0xA068 | LRL | Low reference level
 0xA068 | HAECC2 | Histogram-based AEC/AGC Control 2
 0xA103 | DSPC3 | DSP control
 0xA202 | SCALING_PCLK_DELAY | PCLK scaling = 4, must match COM14
 0xA505 | BD50MAX | 50Hz Banding Step Limit
-0xA6D8 | LPH | Lower Prob High
 0xA6D8 | HAECC3 | Histogram-based AEC/AGC Control 3
-0xA7D8 | UPL | Upper Prob Low
 0xA7D8 | HAECC4 | Histogram-based AEC/AGC Control 4
-0xA8F0 | TPL | Total Prob Low
 0xA8F0 | HAECC5 | Histogram-based AEC/AGC Control 5
-0xA990 | TPH | Total Prob High
 0xA990 | HAECC6 | Histogram-based AEC/AGC Control 6
-0xAA94 | NALG | AEC Algo select
 0xAA94 | HAECC7 | Histogram-based AEC/AGC Control 7
 0xAB07 | BD60MAX | 60Hz Banding Step Limit
 0xB084 | RSVD | Magic value from the internet required for good color
