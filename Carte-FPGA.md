@@ -21,7 +21,9 @@ D'un point de vue logiciel, Vivado est l'outil de développement mis à disposit
 | 14) Ports PMod  | 29) DDR2 memory |
 |15) Capteurs de température
 
+### Connecteur VGA
 
+![VGA connector](https://digilent.com/reference/_media/reference/programmable-logic/nexys-a7/n4m.png)
 
 
 
