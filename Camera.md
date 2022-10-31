@@ -204,7 +204,6 @@ Value  | Register | Description
 0x87C4 | GAM13 | Gamma Curve 13th Segment Input End   Point
 0x88D7 | GAM14 | Gamma Curve 14th Segment Input End   Point
 0x89E8 | GAM15 | Gamma Curve 15th Segment Input End   Point
-0x8C00 | RGB444 | RGB444 Set RGB format
 0x9F78 | HRL | High reference level
 0x9F78 | HAECC1 | Histogram-based AEC/AGC Control 1
 0xA068 | LRL | Low reference level
