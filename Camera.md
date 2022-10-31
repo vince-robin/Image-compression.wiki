@@ -13,20 +13,64 @@ La matrice de couleur est utilisée pour éliminer la diaphonie induite par le p
 
 #### Contrôle de la matrice de couleur
 
-L'OV7670/OV7171 contient un circuit de matrice de couleur 3x3. Cette matrice de couleur effectue la correction de couleur et la conversion de RGB en YUV/YCbCr. De plus, grâce à la caractéristique d'algèbre linéaire de la matrice, elle peut également effectuer le contrôle de la saturation et de la teinte des couleurs, comme indiqué ci-dessous :
+L'OV7670 contient un circuit de matrice de couleur 3x3. Cette matrice de couleur effectue la correction de couleur et la conversion de RGB en YUV/YCbCr. De plus, grâce à la caractéristique d'algèbre linéaire de la matrice, elle peut également effectuer le contrôle de la saturation et de la teinte des couleurs, comme indiqué ci-dessous :
 
 Le circuit matriciel est actif en YUV/YCbCr et d'autres formats dérivés de YUV/YCrCb sont montrés ci-dessous :
+
+$$
+\left[\begin{array}{cc} 
+U \\
+V
+\end{array}\right] or
+\left[\begin{array}{cc} 
+Cr \\ 
+Cb
+\end{array}\right]
+=ColorMatrix\left[\begin{array}{cc} 
+R \\ 
+G \\
+B
+\end{array}\right]
+$$ 
+
+where 
+
+$$
+ColorMatrix=\left[\begin{array}{cc} 
+MTX1 & MTX2 & MTX3 \\
+MTX4 & MTX5 & MTX6
+\end{array}\right] 
+$$
 
 Le signal Y ne provient pas de la matrice de couleur. Le capteur génère directement le signal Y à partir du RGB original. La matrice de couleurs effectue la correction des couleurs, la conversion de RGB en YUV/YCbCr, le contrôle de la teinte et de la saturation des couleurs. Bien que le signal Y ne provienne pas de la matrice de couleur, le calcul doit être effectué par une matrice 3x3 pour obtenir la matrice combinée comme indiqué ci-dessous :
 
 $$
-CombinedMatrix = SaturationMatrix x HueMatrix x ConversionMatrix x CorrectionMatrix
+CombinedMatrix = SaturationMatrix * HueMatrix * ConversionMatrix * CorrectionMatrix
 $$
 
 Et ensuite prendre les deux lignes pour UV/CbCr comme matrice de couleur finale.
 
 #### Matrice de correction des couleurs
-Vous trouverez ci-dessous la matrice de correction des couleurs recommandée pour le module OV7670:
+Ci-dessous la matrice de correction des couleurs recommandée pour le module OV7670 :
+
+$$
+\left[\begin{array}{cc} 
+R0 \\
+G0 \\
+B0 
+\end{array}\right] 
+=\left[\begin{array}{cc} 
+1.36 & -0.3 & -0.06 \\
+-0.20 & 1.32 & -0.12 \\
+-0.04 & -0.55 & 1.59
+\end{array}\right]
+*
+\left[\begin{array}{cc} 
+R \\
+G \\
+B 
+\end{array}\right] 
+$$
 
 ####  Matrice de conversion RVB vers YUV
 La matrice de conversion des couleurs peut être dérivée des équations standard ci-dessous : 
@@ -81,6 +125,8 @@ $$
 
 
 ### Valeurs des registres
+
+Ci-dessous quelques valeurs de registre qui peuvent être particulièrement utiles : 
 
 Value  | Register | Description 
 ------ | -------- | ----------- 
