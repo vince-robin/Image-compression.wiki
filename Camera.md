@@ -40,3 +40,36 @@ $$
 \end{array}
 \right.
 $$
+
+## Connexions avec la carte FPGA NexysA7
+
+
+![PMod Header](https://digilent.com/reference/_media/reference/programmable-logic/nexys-a7/n4v.png)
+
+### Pmod Header JA
+
+| Signal | Pin | Schematic Pin |
+| ------ | --- | --------------|
+| PWDN   | C17 | JA1  |
+| D[0]   | D18 | JA2  |
+| D[2]   | E18 | JA3  |
+| D[4]   | G17 | JA4  |
+| GND    |  /  | JA5  |
+| 3.3V   |  /  | JA6  |
+| RESET  | D17 | JA7  |
+| D[1]   | E17 | JA8  |
+| D[3]   | F18 | JA9  |
+| D[5]   | G18 | JA10 |
+
+### Pmod Header JB
+
+| Signal | Pin | Schematic Pin |
+| ------ | --- | --------------|
+| D[6]   | D14 | JB1  |
+| XCLK   | F16 | JB2  |
+| HREF   | G16 | JB3  |
+| SIOD   | H14 | JB4  |
+| D[7]   | E16 | JB7  |
+| PCLK   | F13 | JB8  |
+| VSYNC  | G13 | JB9  |
+| SIOC   | H16 | JB10 |
