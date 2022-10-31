@@ -33,7 +33,7 @@ B
 \end{array}\right]
 $$ 
 
-where 
+sachant que :
 
 $$
 ColorMatrix=\left[\begin{array}{cc} 
