@@ -133,13 +133,13 @@ Value  | Register | Description
 0x0000 | GAIN | Set gain reg to 0 for AGC
 0x038A | VREF | VSYNC low two bits
 0x0400 | COM1 | Disable CCIR 656
-0x0C00 | COM3 | Default settings
+0x0C00 | COM3 | Lots of stuff, enable scaling, all others off
 0x0C04 | COM3 | Enable scaling, all others disabled
 0x0D40 | COM4 | Magic reserved bit for COM4
 0x0F41 | COM6 | Reset timings
 0x0F4B | COM6 | Enable HREF at optical black
 0x1000 | AECH | Exposure, set ARCJ reg to 0
-0x1100 | CLKRC | Use internal clock
+0x1100 | CLKRC | Prescaler - Fin/(1+1)
 0x1101 | CLKRC | Prescaler then *4 for 25MHz, 30 FPS
 0x1180 | CLKRC | Internal PLL matches input clock
 0x1200 | COM7 | VGA + RGB
@@ -170,9 +170,10 @@ Value  | Register | Description
 0x3A04 | TSLB | Set UV ordering, do not auto-reset window
 0x3C78 | COM12 | Set to no HREF when VSYNC is low
 0x3DC0 | COM13 | Turn on GAMMA and UV Auto adjust
-0x3E00 | COM14 | PCLK scaling off, 3E19 to div by 2
-0x3E19 | COM14 | PCLK factor = 2 when 0x05, if 0x3E00 PCLK scaling
+0x3E00 | COM14 | PCLK scaling off
+0x3E19 | COM14 | PCLK factor = 2
 0x4000 | COM15 | Disable RGB 565 (effective only after disable RGB 444 format)
+0x4010"| COM15 | Full 0-255 output, RGB 565
 0x40D0 | COM15 | RGB565, full output range
 0x4FB3 | MTX1 | Colour conversion matrix 1
 0x50B3 | MTX2 | Colour conversion matrix 2
@@ -204,7 +205,7 @@ Value  | Register | Description
 0x87C4 | GAM13 | Gamma Curve 13th Segment Input End   Point
 0x88D7 | GAM14 | Gamma Curve 14th Segment Input End   Point
 0x89E8 | GAM15 | Gamma Curve 15th Segment Input End   Point
-0x8C00 | RGB444 | RGB444 Set RGB format
+0x8C00 | RGB444 | Set RGB format
 0x9F78 | HAECC1 | Histogram-based AEC/AGC Control 1
 0xA068 | HAECC2 | Histogram-based AEC/AGC Control 2
 0xA103 | DSPC3 | DSP control
