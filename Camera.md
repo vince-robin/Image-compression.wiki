@@ -130,7 +130,7 @@ Ci-dessous quelques valeurs de registre qui peuvent être particulièrement util
 
 Value  | Register | Description 
 ------ | -------- | ----------- 
-0x0000 | GAIN AGC | Set gain reg to 0 for AGC
+0x0000 | GAIN | Set gain reg to 0 for AGC
 0x038A | VREF | VSYNC low two bits
 0x0400 | COM1 | Disable CCIR 656
 0x0C00 | COM3 | Default settings
@@ -165,7 +165,7 @@ Value  | Register | Description
 0x26E3 | VPT | AGC fast mode limits
 0x3280 | HREF | Edge offset
 0x3280 | HREF | Edge offset
-0x32A4 | HREF | Edge offset and low 3 bits of HSTAT and HSTOP
+0x32A4 | HREF | Edge offset and low 3 bits of HSTART and HSTOP
 0x330B | CHLF | Magic value from the internet
 0x3A04 | TSLB | Set UV ordering, do not auto-reset window
 0x3C78 | COM12 | Set to no HREF when VSYNC is low
