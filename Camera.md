@@ -5,6 +5,8 @@ OV7670 est une caméra parallèle CMOS avec une résolution VGA d'Omnivison. La 
 
 Le format YUV/YCrCb 4:2:2 est supporté par la caméra. Les registres COM7 et COM15 doivent être paramétrés de la sorte : 
 
+![Output format](https://github.com/vince-robin/fpga-video-compressor/blob/main/hard/ov7670-camera/img/ov7670-output-format.jpg)
+
 ### Matrice de couleurs
 
 La matrice de couleur est utilisée pour éliminer la diaphonie induite par le processus de micro-lentilles et de filtres de couleur. Elle compense également les effets d'éclairage et de température. La teinte, la saturation des couleurs, la conversion de l'espace couleur de RVB à YUV/YCbCr peuvent également être contrôlées par la matrice de couleurs.
