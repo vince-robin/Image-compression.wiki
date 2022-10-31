@@ -75,6 +75,10 @@ $$
 | SIOC   | H16 | JB10 |
 
 
+
+<img src="https://github.com/vince-robin/fpga-video-compressor/blob/main/hard/ov7670-camera/img/ov7670-nexysA7%20connexions.jpg" alt="camera connexions" width="600"/>
+
+
 ### Valeurs des registres
 
 | Valeur | Signals  | Description |
