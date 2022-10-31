@@ -185,13 +185,16 @@ $$
 | 0x13e5 | COM8     | Enable AGC / AEC |
 | 0x1e23 |          | Mirror Image |
 | 0x6906 |          | Gain of RGB(manually adjusted) |
-| 0x703a | SCALING_XSC        | Default value. HScale. Can have test pattern | 
-| 0x7135 | SCALING_YSC        | Default value. VScale. Can have test pattern | 
-| 0x7211 | SCALING_DCWCTR     | Default value. H down sample by 8 |
-| 0x7301 | SCALING_PCLK_DIV   | Default: 00. lowerbit = COM14. Prescale by 2 | 
-| 0x73f0 | SCALING_PCLK_DIV   |      |
-| 0xa200 | SCALING_PCLK_DELAY | PCLK scaling = 4, must match COM14 | 
-| 0xA202 | SCALING_PCLK_DELAY | PCLK scaling = 4, must match COM14 |
+
+
+
+0x703a | SCALING_XSC        | Default value. HScale. Can have test pattern | 
+0x7135 | SCALING_YSC        | Default value. VScale. Can have test pattern | 
+0x7211 | SCALING_DCWCTR     | Default value. H down sample by 8 |
+0x7301 | SCALING_PCLK_DIV   | Default: 00. lowerbit = COM14. Prescale by 2 | 
+0x73f0 | SCALING_PCLK_DIV   |      |
+0xa200 | SCALING_PCLK_DELAY | PCLK scaling = 4, must match COM14 | 
+0xA202 | SCALING_PCLK_DELAY | PCLK scaling = 4, must match COM14 |
 
 
 
