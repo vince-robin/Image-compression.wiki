@@ -124,7 +124,7 @@ $$
 <img src="https://github.com/vince-robin/fpga-video-compressor/blob/main/hard/ov7670-camera/img/ov7670-nexysA7%20connexions.jpg" alt="camera connexions" width="600"/>
 
 
-### Valeurs des registres
+## Valeurs des registres
 
 Ci-dessous quelques valeurs de registre qui peuvent être particulièrement utiles : 
 
