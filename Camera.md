@@ -142,7 +142,7 @@ Value  | Register | Description
 0x1100 | CLKRC | Prescaler - Fin/(1+1)
 0x1101 | CLKRC | Prescaler then *4 for 25MHz, 30 FPS
 0x1180 | CLKRC | Internal PLL matches input clock
-0x1200 | COM7 | VGA + RGB
+0x1200 | COM7 | Set YUV color output
 0x1204 | COM7 | Set RGB color output
 0x1280 | COM7 | Reset
 0x13E0 | COM8 | Disable AGC / AEC White balance
