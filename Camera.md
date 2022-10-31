@@ -79,21 +79,21 @@ $$
 
 | Valeur | Signals  | Description |
 | ------ | -------- | ------------ |
-| 0x1280 | COM7     | RESET : choix du format de sortie  |
+| 0x1280 | COM7     | Reset |
 | 0x1101 | CLKRC    | Prescaler puis *4 pour 25MHz / 30 FPS  |
 | 0x1100 | CLKRC    | Use internal clock |
 | 0x1180 | CLKRC    | Internal PLL matches input clock |
 | 0x0C00 | COM3     | Default settings |
 | 0x1200 | COM7     | VGA + RGB  |
-| 0x1204 | COM7     | set RGB color output |
-| 0x0c04 | COM3     | Beaucoup de choses, activer la mise à l'échelle, tous les autres désactivés.  |
+| 0x1204 | COM7     | Set RGB color output |
+| 0x0c04 | COM3     | Activer la mise à l'échelle, tous les autres désactivés.  |
 | 0x3e19 | COM14    | Facteur PCLK = 2 lorsque 0x05, si 0x3E00 PCLK scaling   |
 | 0x3e00 | COM14    | SDCW and sclaing PCL, manual scaling enable, PCLK divider, no scaling, normal pclock |
-| 0x4010 | COM15    | Sortie complète 0-255, RGB 565 |
+| 0x4010 | COM15    | Full output ranfe, 0-255, RGB 565 |
 | 0x40d0 | COM15    | RGB565, full output range |
 | 0x3a04 | TSLB     | Définir l'ordre UV,Disable auto-reset window,set correct output data sequence (magic) |
-| 0x8c00 | RGB444   | Définit le format RGB |
-| 0x8c02 | RGB444   |
+| 0x8c00 | RGB444   | Define RGB output format |
+| 0x8c02 | RGB444   | |
 | 0x0f4b | COM6     | Enable HREF at optical black |
 | 0x0f41 | COM6     | Reset timings |
 | 0x3280 | HREF     | Edge offset | 
@@ -109,7 +109,7 @@ $$
 | 0x1a7a | VSTOP    | Vertical Frame stop (high 8 bits) |
 | 0x1A7b | VSTOP    | VSYNC stop |
 | 0x038a | VREF     | VSYNC low two bits |
-| 0x030a | VREF     | Set Vertical Frame control |
+| 0x030a | VREF     | Set Vertical Frame control, vsync edge offset |
 | 0x1438 | COM9     | AGC Celling | 
 | 0x146a | COM9     | Set auto gain ceiling to x16 |
 | 0x1418 | COM9     | MAX AGC value x4 0001_1000 |
@@ -123,7 +123,7 @@ $$
 | 0x6bca | DBLV     | Input clock | 
 | 0x6b4a | DBLV     | Input clock :  set PLL control to 4x and bypass internal regulator | 
 | 0x3dc0 | COM13    | Turn on GAMMA and UV Auto adjust | 
-| 0x1500 | COM10    | Use HREF not hSYNC | 
+| 0x1500 | COM10    | Use HREF not HSYNC | 
 | 0x7a20 | SLOP     |    | 
 | 0x7b10 | GAM1     |    |
 | 0x7c1e | GAM2     |    |
@@ -191,7 +191,7 @@ $$
 | 0x7301 | SCALING_PCLK_DIV   | Default: 00. lowerbit = COM14. Prescale by 2 | 
 | 0x73f0 | SCALING_PCLK_DIV   |      |
 | 0xa200 | SCALING_PCLK_DELAY | PCLK scaling = 4, must match COM14 | 
-| 0xA202 | SCALING_PCLK_DELAY |      |
+| 0xA202 | SCALING_PCLK_DELAY | PCLK scaling = 4, must match COM14 |
 
 
 
