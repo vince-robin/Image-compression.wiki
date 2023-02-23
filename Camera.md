@@ -5,7 +5,8 @@ OV7670 est une caméra parallèle CMOS avec une résolution VGA d'Omnivison. La 
 
 Le format YUV/YCrCb 4:2:2 est supporté par la caméra. Les registres COM7 et COM15 doivent être paramétrés de la sorte : 
 
-![Output format](https://github.com/vince-robin/fpga-video-compressor/blob/main/hard/ov7670-camera/img/ov7670-output-format.jpg)
+![Output format](https://github.com/vince-robin/Image-compression/blob/main/doc/ov7670-camera/img/ov7670-output-format.jpg)
+
 
 ### Matrice de couleurs
 
@@ -121,7 +122,7 @@ $$
  SIOC   | H16 | JB10 
 
 
-<img src="https://github.com/vince-robin/fpga-video-compressor/blob/main/hard/ov7670-camera/img/ov7670-nexysA7%20connexions.jpg" alt="camera connexions" width="600"/>
+<img src="https://github.com/vince-robin/Image-compression/blob/main/doc/ov7670-camera/img/ov7670-nexysA7%20connexions.jpg" alt="camera connexions" width="600"/>
 
 
 ## Valeurs des registres
