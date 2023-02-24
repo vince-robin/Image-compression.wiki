@@ -7,8 +7,8 @@
 
 ## Pages Internet
 
-- YUV 420, YCbCr 422, RGB 444, c’est quoi le chroma subsampling 2 ? (2018, 24 mai). L’Atelier du câble. https://www.latelierducable.com/tv-televiseur/yuv-420-ycbcr-422-rgb-444-cest-quoi-le-chroma-subsampling/
-- Jpeg : Colorspace Transform, Subsampling, DCT and Quantisation — Multimedia Codec Excercises 1.0 documentation. (s. d.-b). https://www.hdm-stuttgart.de/%7Emaucher/Python/MMCodecs/html/jpegUpToQuant.html
+- *YUV 420, YCbCr 422, RGB 444, c’est quoi le chroma subsampling ?* (2018, 24 mai). L’Atelier du câble. https://www.latelierducable.com/tv-televiseur/yuv-420-ycbcr-422-rgb-444-cest-quoi-le-chroma-subsampling/
+- *Jpeg : Colorspace Transform, Subsampling, DCT and Quantisation — Multimedia Codec Excercises 1.0 documentation*. https://www.hdm-stuttgart.de/%7Emaucher/Python/MMCodecs/html/jpegUpToQuant.html
 
 ## Livres
 
