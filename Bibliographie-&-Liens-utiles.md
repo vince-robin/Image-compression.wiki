@@ -7,8 +7,8 @@
 
 ## Pages Internet
 
-- *YUV 420, YCbCr 422, RGB 444, c’est quoi le chroma subsampling ?* (2018, 24 mai). L’Atelier du câble. https://www.latelierducable.com/tv-televiseur/yuv-420-ycbcr-422-rgb-444-cest-quoi-le-chroma-subsampling/
 - *Jpeg : Colorspace Transform, Subsampling, DCT and Quantisation — Multimedia Codec Excercises 1.0 documentation*. https://www.hdm-stuttgart.de/%7Emaucher/Python/MMCodecs/html/jpegUpToQuant.html
+- *YUV 420, YCbCr 422, RGB 444, c’est quoi le chroma subsampling ?* (2018, 24 mai). L’Atelier du câble. https://www.latelierducable.com/tv-televiseur/yuv-420-ycbcr-422-rgb-444-cest-quoi-le-chroma-subsampling/
 
 ## Livres
 
@@ -20,9 +20,9 @@
 
 ## Liens utiles
 
-- *JC-LL/vertigo : VHDL’93 VHDL parser handwritten in Ruby*. GitHub. https://github.com/JC-LL/vertigo
-- *GTKWave*. https://gtkwave.sourceforge.net/
-- *GHDL Main/Home Page*. http://ghdl.free.fr/
-- *IrfanView - Official Homepage - One of the Most Popular Viewers Worldwide*. https://www.irfanview.com/
-- *DCT (Discrete Cosine Transform) calculator online*. https://asecuritysite.com/comms/dct2
 - *Convertisseur décimal, hexadécimal, binaire*. https://sebastienguillon.com/test/javascript/convertisseur.html
+- *DCT (Discrete Cosine Transform) calculator online*. https://asecuritysite.com/comms/dct2
+- *GHDL Main/Home Page*. http://ghdl.free.fr/
+- *GTKWave*. https://gtkwave.sourceforge.net/
+- *IrfanView - Official Homepage - One of the Most Popular Viewers Worldwide*. https://www.irfanview.com/
+- *JC-LL/vertigo : VHDL’93 VHDL parser handwritten in Ruby*. GitHub. https://github.com/JC-LL/vertigo
