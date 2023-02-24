@@ -5,7 +5,7 @@
 - http://web.mit.edu/6.111/www/f2016/tools/OV7670_2006.pdf
 - http://web.mit.edu/6.111/www/f2016/tools/OV7670app.pdf
 
-# Livres
+## Livres
 
 - Waggoner, B. (2009). *Compression for Great Video and Audio, Second Edition : Master Tips and Common Sense (DV Expert)* (2e éd.). Focal Press.
 - Richardson, I. E. (2003). *H.264 and MPEG-4 Video Compression : Video Coding for Next-generation Multimedia* (1re éd.). Wiley.
