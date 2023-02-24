@@ -18,3 +18,11 @@
 - Waggoner, B. (2009). *Compression for Great Video and Audio, Second Edition : Master Tips and Common Sense (DV Expert)* (2e éd.). Focal Press.
 - Yun Q. Shi, & Huifang Sun. (2017). *Image and Video Compression for Multimedia Engineering : Fundamentals, Algorithms, and Standards, Second Edition*. CRC Press.
 
+## Liens utiles
+
+- *JC-LL/vertigo : VHDL’93 VHDL parser handwritten in Ruby*. GitHub. https://github.com/JC-LL/vertigo
+- GTKWave. https://gtkwave.sourceforge.net/
+- GHDL Main/Home Page. http://ghdl.free.fr/
+- IrfanView - Official Homepage - One of the Most Popular Viewers Worldwide. https://www.irfanview.com/
+- DCT (Discrete Cosine Transform) calculator online. https://asecuritysite.com/comms/dct2
+- Convertisseur décimal, hexadécimal, binaire. https://sebastienguillon.com/test/javascript/convertisseur.html
