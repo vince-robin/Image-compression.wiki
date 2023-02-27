@@ -10,7 +10,7 @@
 - *Jpeg : Colorspace Transform, Subsampling, DCT and Quantisation — Multimedia Codec Excercises 1.0 documentation*. https://www.hdm-stuttgart.de/%7Emaucher/Python/MMCodecs/html/jpegUpToQuant.html
 - *YUV 420, YCbCr 422, RGB 444, c’est quoi le chroma subsampling ?* (2018, 24 mai). L’Atelier du câble. https://www.latelierducable.com/tv-televiseur/yuv-420-ycbcr-422-rgb-444-cest-quoi-le-chroma-subsampling/
 
-## Livres
+## Livres, Articles scientifiques
 
 - Bhaskaran, V., & Konstantinides, K. (2013). *Image and Video Compression Standards : Algorithms and Architectures* (The Springer International Series in Engineering and Computer Science, 334) (Softcover reprint of the original 1st ed. 1995). Springer.
 - Richardson, I. E. (2003). *H.264 and MPEG-4 Video Compression : Video Coding for Next-generation Multimedia* (1re éd.). Wiley.
