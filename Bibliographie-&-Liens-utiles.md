@@ -12,7 +12,10 @@
 
 ## Livres, Articles scientifiques
 
+
 - Bhaskaran, V., & Konstantinides, K. (2013). *Image and Video Compression Standards : Algorithms and Architectures* (The Springer International Series in Engineering and Computer Science, 334) (Softcover reprint of the original 1st ed. 1995). Springer.
+- Dąbrowska, A., & Wiatr, K. (2004). E06 : FAST-DCT modified algorithms implemented in FPGA chips for real-time image compression. IFAC Proceedings Volumes, 37(20), 479‑483. https://doi.org/10.1016/s1474-6670(17)30648-1.
+- Ji, X., Kwong, S., Zhao, D. X., Wang, H., Kuo, C., & Dai, Q. (2009). Early Determination of Zero-Quantized 8 $ \,\times\, $ 8 DCT Coefficients. IEEE Transactions on Circuits and Systems for Video Technology, 19(12), 1755‑1765. https://doi.org/10.1109/tcsvt.2009.2026839.
 - Richardson, I. E. (2003). *H.264 and MPEG-4 Video Compression : Video Coding for Next-generation Multimedia* (1re éd.). Wiley.
 - Richardson, I. E. (2023). *Video Codec Design : Developing Image And Video Compression Systems* (1st éd.). WILEY INDIA.
 - Waggoner, B. (2009). *Compression for Great Video and Audio, Second Edition : Master Tips and Common Sense (DV Expert)* (2e éd.). Focal Press.
