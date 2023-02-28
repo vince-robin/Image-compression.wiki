@@ -1,43 +1,34 @@
-Acronyme | Signification |
-|--------|---------------|
-HD | High Definition
-3D | 3 Dimensions
-MB | MegaBytes
-GB | GigaBytes
-DVD | 
-JPEG |
-FPGA |
-DCT
-RGB
-YCrCb
-SVH
-TDW
-YUV
-ITU
-CCIR
-TV
-MP4
-AVI
-PPM
-JPG
-JSON
-PNG
-BMP
-TIFF
-DIVX
-BIN
-H
-W
-NBH
-NBW
-DC
-AC
-DFT
-RLE
-RLD
-VLC
-IDCT
-GOP
-IPB
-ENSTA
-VHDL
+Acronyme | Signification 
+---------|---------------
+3D    | 3 Dimensions
+AC    | Alternative Current 
+AVI   | Audio Video Interleaved
+BMP   | BitMaP
+CCIR  | Comité Consultatif International des Radiocommunications
+DC    | Direct Current
+DCT   | Discrete Cosine Transform
+DFT   | Discrete Fourier Transform
+DVD   | Digital Versatile Disc
+DWT   | Discrete Wavelet Transform
+ENSTA | Ecole Nationale Supérieure des Techniques Avancées
+FPGA  | Field Programmable Gate Array
+GB    | Giga Bytes
+GOP   | Group of Pictures
+HD    | High Definition
+IDCT  | Inverse Discrete Cosine Transform
+IPB   | Intra, Predict, Bidirectional Frames
+ITU   | International Telecommunication Union
+JPEG  | Joint Photographic Experts Group
+JSON  | JavaScript Object Notation
+MB    | Mega Bytes
+PNG   | Portable Network Graphics
+PPM   | Portable Pixmap Format
+RGB   | Red, Green, Blue
+RLD   | Run-Length Decoding
+RLE   | Run-Length Encoding
+SVH   | Système Visuel Humain
+TIFF  | Tagged Image File Format
+TV    | Télévision
+VHDL  | VHSIC Hardware Description Language
+VLC   | Variable Length Coding
+YUV/YCrCb| Luminance, Red chrominance, Blue chrominance
