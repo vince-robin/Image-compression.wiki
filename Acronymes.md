@@ -20,12 +20,16 @@ IPB   | Intra, Predict, Bidirectional Frames
 ITU   | International Telecommunication Union
 JPEG  | Joint Photographic Experts Group
 JSON  | JavaScript Object Notation
+MC    | Motion Compensation
+ME    | Motion Estimation
 MB    | Mega Bytes
+MSE   | Mean Square Error
 PNG   | Portable Network Graphics
 PPM   | Portable Pixmap Format
 RGB   | Red, Green, Blue
 RLD   | Run-Length Decoding
 RLE   | Run-Length Encoding
+SNR   | Signal to Noise Ratio
 SVH   | Système Visuel Humain
 TIFF  | Tagged Image File Format
 TV    | Télévision
